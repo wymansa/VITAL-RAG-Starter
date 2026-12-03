@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cancel-hours",
+    "question": "How many hours before an appointment must I cancel?",
+    "expected_source": "cancellations.txt",
+    "must_contain_any": ["18"],
+    "answerable": true
+  },
+  {
+    "id": "same-day",
+    "question": "Can I request a same-day appointment?",
+    "expected_source": "scheduling.txt",
+    "must_contain_any": ["availability", "available"],
+    "answerable": true
+  },
+  {
+    "id": "lab-results",
+    "question": "How are laboratory results communicated?",
+    "expected_source": "lab_results.txt",
+    "must_contain_any": ["portal"],
+    "answerable": true
+  },
+  {
+    "id": "visiting-hours",
+    "question": "When do visiting hours end?",
+    "expected_source": "visitors.txt",
+    "must_contain_any": ["7"],
+    "answerable": true
+  },
+  {
+    "id": "pay-bill",
+    "question": "How can I pay my bill?",
+    "expected_source": "billing.txt",
+    "must_contain_any": ["online", "front desk"],
+    "answerable": true
+  },
+  {
+    "id": "transport",
+    "question": "Does the clinic provide free transportation?",
+    "expected_source": null,
+    "must_contain_any": [],
+    "answerable": false
+  },
+  {
+    "id": "parking",
+    "question": "Is parking validated at the clinic?",
+    "expected_source": null,
+    "must_contain_any": [],
+    "answerable": false
+  }
+]

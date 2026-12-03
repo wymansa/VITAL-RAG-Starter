@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.mutmut]
+source_paths = ["rag.py"]
+also_copy = ["knowledge_base/"]
+# Mutation runs use the fast retrieval tests only: skip the Class 1 eval
+# suite, which calls the model and has an intentionally failing case.
+pytest_add_cli_args = ["--ignore=tests/test_generation_eval.py"]
